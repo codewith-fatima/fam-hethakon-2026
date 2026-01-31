@@ -1,0 +1,560 @@
+/* =========================================
+   1. GLOBAL & FONTS
+   ========================================= */
+body {
+    background-color: #000;
+    background-image: radial-gradient(circle at 10% 10%, #4a0e4e 0%, #000000 55%);
+    background-attachment: fixed; 
+    color: #ffffff;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+}
+
+/* =========================================
+   2. PRESS HEADER (Exact Font Matching)
+   ========================================= */
+.press-header {
+    padding: 80px 0 40px;
+}
+
+.press-header h1 {
+    font-size: 4rem; /* Image mein font kafi bara hai */
+    font-weight: 900;
+    color: #ff2fa4; /* Exact Pink from image_2173c2.jpg */
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.press-header p {
+    color: #999;
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+/* =========================================
+   3. PRESS CARDS (Box Length & Layout Fix)
+   ========================================= */
+.press-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 25px 35px; /* Length control ke liye padding adjust ki */
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    min-height: 180px; /* Box ki ek standard length set ki */
+    transition: 0.3s;
+}
+
+.press-card.active {
+    background: #ff2fa4; /* Full pink box as per image */
+    border: none;
+}
+
+.logo-box {
+    min-width: 140px;
+    height: 100px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.8rem;
+    color: white;
+    margin-right: 40px;
+    text-transform: lowercase;
+}
+
+.content h5 {
+    font-weight: 800;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.content p {
+    color: #b1b1b1;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.press-card.active .content p, 
+.press-card.active .content h5 {
+    color: #ffffff;
+}
+
+.date {
+    font-size: 0.8rem;
+    color: #ff2fa4; 
+    font-weight: 600;
+    display: block;
+    text-align: right;
+}
+
+.press-card.active .date {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* =========================================
+   4. FOOTER & LOGO (DØWN Letter Fix)
+   ========================================= */
+.navbar-brand, .footer-logo {
+    font-weight: 900;
+    letter-spacing: 2px;
+    font-size: 1.8rem;
+    color: white !important;
+    text-decoration: none;
+}
+
+.footer-section {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 60px 0;
+    margin-top: 100px;
+}
+
+.footer-nav a {
+    color: #ffffff;
+    margin-left: 20px;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.footer-socials i {
+    font-size: 1.2rem;
+    margin-left: 20px;
+    color: white;
+}
+
+.legal-links a {
+    color: #666;
+    font-size: 0.75rem;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* =========================================
+   1. FAQ HEADER & TILTED ICON
+   ========================================= */
+.faq-icon-box {
+    background: linear-gradient(135deg, #d946ef, #ec4899);
+    width: 140px;
+    height: 130px;
+    border-radius: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-7deg); /* Image ke mutabiq tilted style */
+    box-shadow: 12px 12px 0px rgba(255, 255, 255, 0.05);
+    margin-bottom: 20px;
+}
+
+.faq-icon-text {
+    font-weight: 900;
+    font-size: 2.5rem;
+    color: #000; /* Pink box ke andar black text */
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #ff2d95, #9333ea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+/* =========================================
+   2. ACCORDION (Glassmorphism Effect)
+   ========================================= */
+.custom-accordion .accordion-item {
+    background: rgba(255, 255, 255, 0.04) !important; /* Semi-transparent background */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 15px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+    background: transparent !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 1.5rem;
+    box-shadow: none !important;
+}
+
+/* Arrow color white */
+.custom-accordion .accordion-button::after {
+    filter: invert(1);
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #ff2fa4 !important; /* Open hone par pink text */
+}
+
+.accordion-body {
+    background: transparent;
+    color: #b1b1b1;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+/* =========================================
+   3. NAVBAR & FOOTER FIXES
+   ========================================= */
+.navbar-brand {
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.small-nav a {
+    color: #b1b1b1 !important;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.small-nav a:hover {
+    color: #ff2fa4 !important;
+}
+
+footer {
+    background: transparent;
+}
+
+.footer-socials a {
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #ff2fa4;
+}
+
+/* =========================================
+   1. GLOBAL & FONTS (Exact matching)
+   ========================================= */
+body {
+    background-color: #000;
+    background-image: radial-gradient(circle at 10% 20%, #4a0e4e 0%, #000000 60%);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+.text-pink {
+    color: #ff2fa4 !important;
+}
+
+/* =========================================
+   2. CONTACT CARD (Glassmorphism)
+   ========================================= */
+.contact-card-main {
+    background: rgba(255, 255, 255, 0.05); /* Image jaisa faint transparent look */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================================
+   3. FORM INPUTS (Dark Style)
+   ========================================= */
+.form-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.down-input {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+    color: white !important;
+    padding: 12px 15px;
+}
+
+.down-input:focus {
+    border-color: #ff2fa4 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 47, 164, 0.25) !important;
+}
+
+/* =========================================
+   4. CAPTCHA & SUBMIT BUTTON
+   ========================================= */
+.captcha-container {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: #333;
+    font-size: 0.85rem;
+    max-width: 300px;
+}
+
+.btn-submit {
+    background: linear-gradient(90deg, #ec4899, #9333ea) !important;
+    border: none !important;
+    border-radius: 50px !important; /* Capsule shape button */
+    padding: 12px 50px !important;
+    font-weight: 800 !important;
+    color: white !important;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* =========================================
+   5. NAVBAR & FOOTER (DØWN Branding)
+   ========================================= */
+.navbar-brand, .footer-section h3 {
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.small-link {
+    font-size: 0.85rem;
+    color: #b1b1b1 !important;
+}
+
+.active-link {
+    color: #ff2fa4 !important;
+}
+
+.border-top-custom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-left: 20px;
+}
+
+.footer-socials a {
+    color: white;
+    margin-left: 15px;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #ff2fa4;
+}
+
+.x-small {
+    font-size: 0.75rem;
+    color: white;
+    text-decoration: none;
+}
+
+/* =========================================
+   1. GLOBAL & FONTS (Matching image_216c7e.png)
+   ========================================= */
+body {
+    background-color: #0d0115; /* Deep dark background */
+    background-image: radial-gradient(circle at top left, #4e0350 0%, #0d0115 50%);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.text-pink {
+    color: #ff12a6 !important; /* Sharp pink from the 'Contact Us' heading */
+}
+
+/* =========================================
+   2. CONTACT CARD (The Main Container)
+   ========================================= */
+.contact-card-main {
+    background: rgba(255, 255, 255, 0.03); /* Subtle glass transparency */
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 40px; /* Highly rounded corners as per image */
+    padding: 60px !important;
+    backdrop-filter: blur(15px);
+}
+
+/* =========================================
+   3. INPUT FIELDS (Dark & Sleek)
+   ========================================= */
+.form-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.down-input {
+    background: #1a0b21 !important; /* Very dark purple-black input */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    color: white !important;
+    padding: 14px 18px !important;
+    margin-bottom: 20px;
+}
+
+.down-input:focus {
+    border-color: #ff12a6 !important;
+    box-shadow: 0 0 8px rgba(255, 18, 166, 0.3) !important;
+}
+
+/* =========================================
+   4. THE SUBMIT BUTTON (The Highlight)
+   ========================================= */
+.btn-submit {
+    background: linear-gradient(90deg, #ff12a6 0%, #7e22ce 100%) !important;
+    border: none !important;
+    border-radius: 50px !important; /* Oval/Capsule shape */
+    padding: 12px 60px !important;
+    font-weight: 800 !important;
+    color: white !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 15px rgba(255, 18, 166, 0.4);
+}
+
+/* =========================================
+   5. NAVBAR & FOOTER (Exact DØWN Brand)
+   ========================================= */
+.navbar-brand, .footer-section h3 {
+    font-weight: 900;
+    letter-spacing: 2px;
+    font-family: 'Arial Black', sans-serif; /* For that thick bold look */
+}
+
+.small-link {
+    color: #9ca3af !important;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.active-link {
+    color: white !important; /* Active link often remains white or pink */
+}
+
+.border-top-custom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-nav a {
+    color: #ffffff;
+    font-size: 0.85rem;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+.footer-socials a {
+    color: white;
+    margin-left: 20px;
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.footer-socials a:hover {
+    color: #ff12a6;
+    opacity: 1;
+}
+
+/* =========================================
+   1. GLOBAL FIXES & BACKGROUND
+   ========================================= */
+body {
+    background-color: #0d0115; 
+    background-image: radial-gradient(circle at top left, #4e0350 0%, #0d0115 55%);
+    background-attachment: fixed; 
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+/* =========================================
+   2. NAVBAR FIX (Contact Us in one line)
+   ========================================= */
+.navbar-nav {
+    display: flex !important;
+    flex-direction: row !important; /* Force horizontal alignment */
+    align-items: center;
+    flex-wrap: nowrap !important; /* Prevents Contact Us from breaking to next line */
+}
+
+.nav-link {
+    white-space: nowrap !important; /* Words won't break */
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+}
+
+/* =========================================
+   3. FOOTER TEXT READABILITY FIX (For Home, FAQ, Contact)
+   ========================================= */
+.footer-section {
+    background-color: #0d0115; /* Ensures consistent dark background */
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 60px 0;
+    margin-top: 100px;
+    color: #ffffff !important; /* All text white by default */
+}
+
+/* Specific fix for unreadable gray text in footer */
+.footer-section p, 
+.footer-section .text-muted, 
+.footer-section .text-secondary,
+.footer-section .x-small {
+    color: #b1b1b1 !important; /* Light gray for readability */
+}
+
+.footer-section h3, 
+.footer-section .footer-logo {
+    color: #ffffff !important;
+    font-weight: 900;
+}
+
+.footer-nav a {
+    color: #ffffff !important;
+    margin-left: 20px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #ff12a6 !important;
+}
+
+.footer-socials a i {
+    color: #ffffff !important;
+    font-size: 1.2rem;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.legal-links a, .footer-legal a {
+    color: #888 !important; /* Terms & Privacy readable gray */
+    font-size: 0.75rem;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* =========================================
+   4. CONTACT PAGE LAYOUT FIX
+   ========================================= */
+.contact-card-main {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 40px;
+    padding: 60px !important;
+    backdrop-filter: blur(15px);
+}
+
+.btn-submit {
+    background: linear-gradient(90deg, #ff12a6 0%, #7e22ce 100%) !important;
+    border-radius: 50px !important;
+    color: white !important;
+    font-weight: 800 !important;
+}
